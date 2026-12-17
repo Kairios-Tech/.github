@@ -1,54 +1,81 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Kairios-Tech/.github/main/kairios-logo.png" alt="Logo Kairios" width="96" />
-  <h1>KAIRIOS</h1>
-  <p><strong>Le bon moment pour tout donner.</strong></p>
-  <p><a href="https://kairios.tech/">Découvrir Kairios →</a></p>
-</div>
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kairios-Tech/.github/main/kairios-banner.jpg" alt="Le mot KAIRIOS rempli par une photo de montagne" width="100%" />
+  <a href="https://kairios.tech/"><img src="https://raw.githubusercontent.com/Kairios-Tech/.github/main/anime/nuit.svg" alt="KAIRIOS. Le pouls d'une nuit se trace de 23 h à 7 h et remplit le mot Kairios. Le bon moment pour tout donner." width="100%" /></a>
 </p>
 
----
+<h3 align="center">Pousser, doser ou récupérer ?</h3>
 
-## Le problème
-
-Un sportif s'entraîne souvent au jugé : il pousse les jours où il aurait dû récupérer, et lève le pied les jours où il était prêt. Les signes sont là, dans sa nuit (variabilité cardiaque, cœur au repos, sommeil) et dans sa charge des dernières semaines, mais personne ne les lui traduit en une décision simple, le matin, avant la séance.
-
-## Ce que fait Kairios
-
-Un bracelet porté jour et nuit, une app iPhone et un site. Chaque matin, Kairios compare la nuit de l'athlète à **sa propre normale**, jamais à celle des autres, et lui donne un repère :
-
-1. **L'état du jour** : récupérer, doser, normal ou prêt.
-2. **Le score du matin**, de 1 à 100, toujours d'accord avec l'état.
-3. **Le pourquoi** : ce qui fait monter le score, ce qui le fait baisser, et ce qui manquait pour le calculer.
+<p align="center">Chaque matin, Kairios compare ta nuit à <strong>ta propre normale</strong>, jamais à celle des autres, et t'aide à décider.</p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kairios-Tech/.github/main/kairios-matins.gif" alt="Trois matins d'exemple : 82 Pousse, 54 Dose, 41 Récupère" width="100%" />
+  <a href="https://apps.apple.com/fr/app/kairios/id6826299783"><img src="https://raw.githubusercontent.com/Kairios-Tech/.github/main/anime/bouton.svg" alt="Voir Kairios sur l'App Store" height="54" /></a>
 </p>
 
-<p align="center"><sub>Données d'exemple. Un repère d'entraînement, pas un avis médical.</sub></p>
+<p align="center">
+  <a href="https://kairios.tech/">kairios.tech</a> ·
+  <a href="https://www.linkedin.com/company/kairios-tech/">LinkedIn</a> ·
+  <a href="mailto:support@kairios.tech">support@kairios.tech</a>
+</p>
 
-## Pour l'athlète, pour son préparateur
+## Chaque matin, un chiffre et une décision
 
-- **L'athlète** voit son matin, son sommeil, sa charge, ses séances et ses repas, et peut partager son matin en image.
-- **Le préparateur** voit son équipe d'un coup d'œil : qui est prêt, qui doit lever le pied, qui n'a pas de repère ce matin.
-- **La nutrition** suit l'entraînement : recettes, semaine de repas et liste de courses.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kairios-Tech/.github/main/anime/matin.svg" alt="Trois matins d'exemple : 82, pousse ; 54, dose ; 41, récupère. À côté, ce qui fait monter ou baisser le score : variabilité, cœur au repos, sommeil et charge." width="100%" />
+</p>
 
-## Les données de santé
+Le score va de 1 à 100. Tu vois toujours ce qui l'a fait monter, ce qui l'a fait baisser, et ce qui manquait pour le calculer. C'est un repère d'entraînement, pas un avis médical.
 
-- Hébergées **sur nos propres serveurs**, servies uniquement en **HTTPS**.
-- **L'athlète choisit** ce que voit son préparateur ; nos administrateurs ne voient pas ses données de santé.
-- **Aucun chiffre de santé** dans les notifications.
+## De ta nuit à ta séance
 
-## Qui est derrière
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kairios-Tech/.github/main/anime/etapes.svg" alt="1. Tu dors, avec le bracelet ou Apple Santé. 2. Kairios compare ta nuit à ta propre normale. 3. Tu décides : pousse, dose ou récupère." width="100%" />
+</p>
 
-Kairios est construit par trois fondateurs : **Leo**, **Erik** et **Guerric**.
+## Dans l'app
 
-## En savoir plus
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kairios-Tech/.github/main/ecrans/matin.webp" alt="L'écran du matin : le score et ce qui l'explique" width="24%" />
+  <img src="https://raw.githubusercontent.com/Kairios-Tech/.github/main/ecrans/nuit.webp" alt="L'écran de la nuit : la note, la durée et la régularité du sommeil" width="24%" />
+  <img src="https://raw.githubusercontent.com/Kairios-Tech/.github/main/ecrans/assiette.webp" alt="Composer un bowl : l'assiette se dessine et ses apports se calculent" width="24%" />
+  <img src="https://raw.githubusercontent.com/Kairios-Tech/.github/main/ecrans/courses.webp" alt="La liste de courses de la semaine, rangée par rayon" width="24%" />
+</p>
 
-**[kairios.tech](https://kairios.tech/)** · [support@kairios.tech](mailto:support@kairios.tech)
+<p align="center"><sub>Personne et données d'exemple.</sub></p>
 
-<div align="center">
-  <sub>Pour ceux qui veulent savoir quand tout donner.</sub>
-</div>
+- 😴 **Ton sommeil**, expliqué avec des graphiques clairs
+- 🏃 **Tes séances** et ta charge de la semaine
+- 🍽️ **Tes repas**, estimés à partir d'une photo et organisés selon tes entraînements
+- 💬 **Un coach** qui répond à partir de tes données
+
+## Questions
+
+<details>
+<summary><strong>Faut-il le bracelet ?</strong></summary>
+<br />
+
+Non. L'app marche avec le bracelet Kairios, sans écran, ou avec les données d'Apple Santé.
+
+</details>
+
+<details>
+<summary><strong>Et pour les préparateurs ?</strong></summary>
+<br />
+
+Ils ont leur espace sur le site : qui est prêt, qui doit lever le pied, qui n'a pas de repère ce matin. Ils fixent les séances et voient seulement ce que chaque athlète choisit de partager.
+
+</details>
+
+<details>
+<summary><strong>Où vont mes données de santé ?</strong></summary>
+<br />
+
+Sur nos propres serveurs, servies uniquement en HTTPS. Nos administrateurs ne voient pas tes données de santé, et aucun chiffre de santé n'apparaît dans les notifications.
+
+</details>
+
+<details>
+<summary><strong>Qui construit Kairios ?</strong></summary>
+<br />
+
+Trois fondateurs : **Leo**, **Erik** et **Guerric**.
+
+</details>
